@@ -5,7 +5,7 @@
 ---
 
 ## 📄 Paper
-Our IEEE IV 2026 paper, HeteroPROMPT: A Real-time and Privacy-Preserving Heterogeneous Collaborative Perception Framework, has been accepted to the IROS 2026. 
+Our paper, HeteroPROMPT: A Real-time and Privacy-Preserving Heterogeneous Collaborative Perception Framework, has been accepted to the IROS 2026. 
 The paper will be available soon.
 
 **Authors**: Armin Maleki and Hayder Radha
